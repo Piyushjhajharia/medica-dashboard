@@ -1,7 +1,7 @@
 ## Running the project
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Piyushjhajharia/medica-dashboard.git
 cd medical-dashboard
 cp .env.example .env
 docker-compose up --build
